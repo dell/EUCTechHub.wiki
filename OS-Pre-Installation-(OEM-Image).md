@@ -8,6 +8,8 @@ For Dell PCs there are 3 major scenarios:
 
 ## OS Installation scenarios
 ### Standard Windows Installation
+Dell Applications (blue boxes on the right) may depend on system configuration. For example Dell PremierColor will only be pre-installed when an PremierColor Panel is build in etc. 
+
 ![image](https://user-images.githubusercontent.com/99353146/156354904-19f03c24-ef65-4c16-b381-b508c29af5e0.png)
 
 ### Dell Ready Image
