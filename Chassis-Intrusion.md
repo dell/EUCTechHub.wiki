@@ -41,5 +41,5 @@ _**Note: This example is leveraging direct WMI capabilities**_
 
 [Dell Latitude 5420 Service Manual – System setup options](https://www.dell.com/support/manuals/en-us/latitude-5420-laptop/5420_sp14_sm/system-setup-options?guid=guid-421a62da-c2c6-4331-b055-f43a7d985211&lang=en-us )
 
-[Dell Agentless Client Manageability Technical Whitepaper](https://downloads.dell.com/manuals/common/dell-agentless-client-manageability.pdf)
+[Dell Agentless Client Manageability Technical Whitepaper](https://downloads.dell.com/manuals/common/dell-agentless-client-manageability.pdf) (aka Direct WMI Capabilities)
 
