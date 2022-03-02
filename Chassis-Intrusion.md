@@ -8,7 +8,7 @@ If a platform is supporting this feature, you will have a menu-item in BIOS as s
 
 ![WIN_20210813_14_46_48_Pro](https://user-images.githubusercontent.com/99353146/156333347-f3903257-0e2d-4077-bed6-30a756a89a2a.jpg)
 
-### There are 4 Settings for Chassis Intrusion in BIOS
+As you can see from picture above there are 4 Settings for Chassis Intrusion in BIOS:
 
 > * **Disabled:** Chassis Intrusion is deactivated
 > * **Enabled:** Chassis Intrusion is enabled and if an intrusion is detected it will report during POST
