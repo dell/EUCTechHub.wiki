@@ -48,3 +48,6 @@ As you can see from picture below, the device door was opened and closed. Thus s
 
 [Dell Agentless Client Manageability Technical Whitepaper](https://downloads.dell.com/manuals/common/dell-agentless-client-manageability.pdf) (aka Direct WMI Capabilities)
 
+# Author(s)
+Mesut Kaptanoglu
+
