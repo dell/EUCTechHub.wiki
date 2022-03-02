@@ -17,18 +17,23 @@ If a platform is supporting this feature, you will have a menu-item in BIOS as s
 
 
 
-## Code example 1 - Show current value of "ChasIntrusion":
+## Example 1 - Show current value of "ChasIntrusion":
 _**Note: This example is leveraging direct WMI capabilities**_
 
 `Get-WmiObject -Namespace root/dcim/sysman/biosattributes -Class EnumerationAttribute | Where-Object {$_.AttributeName -eq "ChasIntrusion"} | select currentvalue`
 
-## Code example 2 - Change from default setting (“SilentEnable”) to “Enabled”: 
+## Example 2 - Change from default setting (“SilentEnable”) to “Enabled”: 
 _**Note: This example is leveraging direct WMI capabilities**_
 
 `$Intrusion= Get-WMIObject -Namespace root/dcim/sysman/biosattributes -class BIOSAttributeInterface`
 
 `$Intrusion.SetAttribute(0,0,0,"ChasIntrusion","Enabled")`
 
+## Example 3 - Reset a device with Chassis Intrusion (from "Tripped" to "Door closed")
+_**Note: This example is leveraging direct WMI capabilities**_
+As you can see from picture below, the device door was opened and closed. Thus status of Chassis Intrusion (CurrentValue) is 1 (Tripped). With the next line of code, leveraging value "4" (Trip reset) it will be reset to value "3" (Door closed). Now the system is able to detect the next chassis intrusion. 
+
+![image](https://user-images.githubusercontent.com/99353146/156352764-b1b681ea-eba9-49ec-b71a-4b00dde3ba75.png)
 
 
 ## References
