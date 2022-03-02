@@ -17,7 +17,7 @@ If a platform is supporting this feature, you will have a menu-item in BIOS as s
 
 
 
-## Code examp_**Note: This example is leveraging direct WMI capabilities**_le 1 - Show current value of "ChasIntrusion":
+## Code example 1 - Show current value of "ChasIntrusion":
 _**Note: This example is leveraging direct WMI capabilities**_
 
 `Get-WmiObject -Namespace root/dcim/sysman/biosattributes -Class EnumerationAttribute | Where-Object {$_.AttributeName -eq "ChasIntrusion"} | select currentvalue`
