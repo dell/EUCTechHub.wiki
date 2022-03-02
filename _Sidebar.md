@@ -1,1 +1,2 @@
-This is a sidebar
+* [Dell Command](www.dell.com/command)
+* [Dell Intune Script Library](https://github.com/dell/IntuneScriptLibrary)
