@@ -1,0 +1,24 @@
+# Overview
+As you all aware, there is no concept of OS Deployment with Modern Management. Modern UEM solutions expect on OS installation on the device whether it is a Smartphone, Table or PC. 
+
+For Dell PCs there are 3 major scenarios: 
+* Standard Windows Installation
+* Dell Ready Image (formerly known as Generic Image)
+* Dell OS Recovery Image
+
+## OS Installation scenarios
+### Standard Windows Installation
+![image](https://user-images.githubusercontent.com/99353146/156354904-19f03c24-ef65-4c16-b381-b508c29af5e0.png)
+
+### Dell Ready Image
+![image](https://user-images.githubusercontent.com/99353146/156354968-e6fc8870-25d9-42e5-8580-cabde853a9d2.png)
+
+### Dell OS Recovery Image
+F12 Boot Menu
+
+![image](https://user-images.githubusercontent.com/99353146/156355094-82eca7d0-9bf5-4b93-b194-e86ddadb9b91.png)
+
+***
+
+**_Author(s):_**
+_Mesut Kaptanoglu_
