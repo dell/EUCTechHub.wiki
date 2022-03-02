@@ -59,6 +59,9 @@ Documentation for translating Entitlement results:
 # Using results as a sensor with VMware Workspace ONE
 ![image](https://user-images.githubusercontent.com/99353146/156345224-0c6ed4f9-73a7-4ce0-b00f-256a8361341b.png)
 
-# Author(s)
+
+***
+
+Author(s)
 Mesut Kaptanoglu
 
