@@ -20,6 +20,9 @@ F12 Boot Menu
 
 ![image](https://user-images.githubusercontent.com/99353146/156355094-82eca7d0-9bf5-4b93-b194-e86ddadb9b91.png)
 
+# Conclusion
+All three scenarios may impact your scripting efforts and therefore you should take them into consideration. At least you should clearly state which scenario you are addressing with your script. There may be additional scenarios depending other OS Recovery use cases and methods (e.g., using built-in Windows Recovery options etc.) that would cause different behavior that you may need to consider in your scripts.
+
 ***
 
 **_Author(s):_**
