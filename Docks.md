@@ -13,3 +13,6 @@ _**Note: This example requires Dell Command Monitor**_
 _**Note: This example requires Dell Command Monitor**_
 
 `Get-CimInstance -Namespace root\dcim\sysman -ClassName DCIM_Chassis | Select-Object -Property Version`
+
+# Author(s)
+Mesut Kaptanoglu
