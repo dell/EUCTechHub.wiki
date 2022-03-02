@@ -1,12 +1,14 @@
 A short introduction into Dell SupportAssist WMI capabilities that can be used for sensors with VMware Workspace ONE and other use cases. 
 
 # Overview
-## DSA_RegistrationInformation
-> InstanceID
-> IsRegistrationDone
-> RegistrationTime
+## SupportAssist WMI Classes
 
-## DSA_CaseInformation
+**DSA_RegistrationInformation**
+* > InstanceID
+* > IsRegistrationDone
+* > RegistrationTime
+
+**DSA_CaseInformation**
 * > InstanceID
 * > CaseID
 * > Description
@@ -15,14 +17,14 @@ A short introduction into Dell SupportAssist WMI capabilities that can be used f
 * > CaseCreationTime
 * > AlertDetails
 
-## DSA_AlertInformation
+**DSA_AlertInformation**
 * > InstanceID
 * > TrapID
 * > EventID
 * > AlertDecription
 * > AlertTime
 
-## DSA_SystemInformation
+**DSA_SystemInformation**
 * > Name
 * > IsConfigurationSet
 * > Entitlement (e.g. 1 = Basic Support, 2 = ProSupport, 3= ProSupportPlus, 6= ProSupport Flex for Client)
@@ -47,6 +49,7 @@ Documentation for translating Entitlement results:
 ![image](https://user-images.githubusercontent.com/99353146/156344446-ab56ff3a-291c-45c9-baf4-a74adfd1341a.png)
 
 # Using results as a sensor with VMware Workspace ONE
-![image](https://user-images.githubusercontent.com/99353146/156344621-0d471945-2b48-44ed-a135-310a163060f4.png)
+![image](https://user-images.githubusercontent.com/99353146/156345224-0c6ed4f9-73a7-4ce0-b00f-256a8361341b.png)
+
 
 
