@@ -1,6 +1,14 @@
 A short introduction into Dell SupportAssist WMI capabilities that can be used for sensors with VMware Workspace ONE and other use cases. 
 
 # Overview
+You can get information about the state of each system where SupportAssist is deployed by using Windows Management Instrumentation (WMI) classes. The namespace to access the SupportAssist profiles and classes is root\supportassist. The information that are exposed by WMI classes is as follows:
+
+* Registration status
+* Support request details
+* Alert details
+* Configuration and entitlement details
+
+
 ## SupportAssist WMI Classes
 
 **DSA_RegistrationInformation**
