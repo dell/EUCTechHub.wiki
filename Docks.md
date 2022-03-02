@@ -16,5 +16,6 @@ _**Note: This example requires Dell Command Monitor**_
 
 ***
 
-Author(s)
-Mesut Kaptanoglu
+_**Author(s):**_
+
+_Mesut Kaptanoglu_
