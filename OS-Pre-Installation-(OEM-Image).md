@@ -13,10 +13,11 @@ Dell Applications (blue boxes on the right) may depend on system configuration. 
 ![image](https://user-images.githubusercontent.com/99353146/156354904-19f03c24-ef65-4c16-b381-b508c29af5e0.png)
 
 ### Dell Ready Image
+This is a clean Windows installation that only contains OS and drivers. Nothing else. The Ready Image is provided as an add-On by our Dell Configuration Services. 
 ![image](https://user-images.githubusercontent.com/99353146/156354968-e6fc8870-25d9-42e5-8580-cabde853a9d2.png)
 
 ### Dell OS Recovery Image
-F12 Boot Menu
+You can start a OS Recovery via the F12 Boot Menu during POST. This feature will use Dell BiosConnect & Dell SupportAssistOSRecovery to install a fresh copy of a Dell Windows install.
 
 ![image](https://user-images.githubusercontent.com/99353146/156355094-82eca7d0-9bf5-4b93-b194-e86ddadb9b91.png)
 
