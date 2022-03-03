@@ -24,3 +24,8 @@ Dell Tool | Driver ID | Version | Release Date | Auto-Update available? | Link |
 
 ***Last updated 01 Mar 2022***
 
+***
+
+_**Author(s):**_
+
+_Mesut Kaptanoglu_
