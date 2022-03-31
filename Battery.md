@@ -4,6 +4,7 @@
 
 ## Partnumber
 _**Note: This example is for Latitude notebooks only**_
+
 Determine the part number of a notebook battery. 
 
 _**Through WMI:**_
@@ -18,6 +19,13 @@ Write-Host $PNWMI.Substring(5,5)
 ![WMI_Battery](https://user-images.githubusercontent.com/99353146/161080877-cd251038-8b86-4210-8bf2-0af3dd5e38a5.PNG)
 
 _**Example with Dell Command Monitor:**_
+
+```
+
+xyz
+
+
+```
 
 ## PPID
 _**Note: This example is for Latitude notebooks only and requires Dell Command Monitor**_
