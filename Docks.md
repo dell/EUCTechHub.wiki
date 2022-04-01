@@ -1,6 +1,7 @@
 # Useful information & examples around Dell docks. 
+_**Note: This article is applicable for WD19xx and newer docks. First generation of USB Typ-C / Thunderbolt docks like WD15, TB15, TB16 may have limited capabilities**_
 
-
+Typical asks about Docking Stations is to query Service-Tag, Model and Firmware version. 
 
 ## With Dell Command Monitor
 
