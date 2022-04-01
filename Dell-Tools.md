@@ -29,6 +29,12 @@ Dell Tool | Driver ID | Version | Release Date | Link | Comments
 
 ## Dell Client Command Suite
 
+### Dell Command Configure
+
+### Dell Command Monitor
+
+### Dell Command Update
+
 ## Dell Display Manager
 
 ## Dell Optimizer
