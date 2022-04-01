@@ -22,4 +22,5 @@ Dell SupportAssist WMI with Fan detached:
 _**Author(s):**_
 
 _Mesut Kaptanoglu_
+
 _Sven Riebe_
