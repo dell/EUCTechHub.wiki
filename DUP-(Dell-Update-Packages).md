@@ -1,6 +1,6 @@
 # Introduction
 
-A Dell Update Package (DUP) is a self-contained executable file in a standard package format that updates a single software element on the system.
+A Dell Update Package (DUP) is a self-contained executable file in a standard package format that updates a single software element on the system. A DUP is used on BIOS-, Firmware and Driver-Updates. Most of the Dell Applications (Dell Command etc.) are also provided as DUP. 
 
 ## DUP return codes
 | Return code Name |	Return code |
