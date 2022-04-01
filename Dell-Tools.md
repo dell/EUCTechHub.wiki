@@ -30,9 +30,10 @@ Dell Tool | Driver ID | Version | Release Date | Link | Comments
 ## Dell Client Command Suite
 
 ### Dell Command Configure
+Dell Command Configure provides configuration capability to business client systems BIOS. You can configure the BIOS using a User Interface (UI) or a Command Line Interface (CLI).
 
 ### Dell Command Monitor
-he Dell Command | Monitor software application enables remote management of client systems. It uses application programs to access the system information, monitor the status, or change the state of the system such as remotely shutting down the system.
+The Dell Command | Monitor software application enables remote management of client systems. It uses application programs to access the system information, monitor the status, or change the state of the system such as remotely shutting down the system.
 
 #### MORE
 
