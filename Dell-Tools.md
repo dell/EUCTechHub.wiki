@@ -32,8 +32,13 @@ Dell Tool | Driver ID | Version | Release Date | Link | Comments
 ### Dell Command Configure
 
 ### Dell Command Monitor
+he Dell Command | Monitor software application enables remote management of client systems. It uses application programs to access the system information, monitor the status, or change the state of the system such as remotely shutting down the system.
+
+#### MORE
+
 
 ### Dell Command Update
+Dell Command Update is a stand-alone application (Win32 or UWP) for client systems, that provides updates for system software that is released by Dell. This application simplifies the BIOS, firmware, driver, and application update experience for Dell client hardware.
 
 ## Dell Display Manager
 
