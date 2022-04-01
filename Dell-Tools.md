@@ -41,15 +41,17 @@ The Dell Command | Monitor software application enables remote management of cli
 ### Dell Command Update
 Dell Command Update is a stand-alone application (Win32 or UWP) for client systems, that provides updates for system software that is released by Dell. This application simplifies the BIOS, firmware, driver, and application update experience for Dell client hardware.
 
+***
+
 ## Dell Display Manager
+
+***
 
 ## Dell Optimizer
 
+***
+
 ## Dell Trusted Device Agent
-
-
-
-
 
 
 
