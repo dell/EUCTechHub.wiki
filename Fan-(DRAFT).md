@@ -1,4 +1,4 @@
-Not recommended because not able to capture Fan failure via WMI (Win32_Fan) or Dell Command Monitor (DCIM_Fan / DCIM_ThermalInformation). But with SupportAssist WMI you will get some information... Further investigation needed. 
+Not recommended because not able to capture Fan failure (detached fan cable during operation) via WMI (Win32_Fan) or Dell Command Monitor (DCIM_Fan / DCIM_ThermalInformation). But with SupportAssist WMI you will get some information... Further investigation needed. 
 
 Please also see https://www.dell.com/support/kbdoc/en-us/000176829/dell-command-monitor-will-not-report-fan-status-on-most-optiplex-desktops for more information. 
 
