@@ -54,11 +54,15 @@ https://www.delldisplaymanager.com/
 
 ## Dell Optimizer
 
+Dell Optimizer optimizes the performance of applications on your system. It improves productivity, performance, and user experience through system usage analysis and learning.
+
 https://www.dell.com/optimizer
 
 ***
 
 ## Dell Trusted Device Agent
+
+The Dell Trusted Device (formerly Dell BIOS Verification) agent includes BIOS Verification, Image Capture, and BIOS Events & Indicators of Attack. BIOS Verification provides customers with affirmation that devices are secured below the operating system, a place where IT administrator visibility is lacking. It enables customers to verify BIOS integrity using an off-host process without interrupting the boot process. 
 
 https://www.dell.com/support/kbdoc/en-us/000126098/what-is-dell-trusted-device 
 
