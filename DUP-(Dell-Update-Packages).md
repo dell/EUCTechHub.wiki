@@ -28,3 +28,8 @@ Latest Command Line Options can be found by executing the DUP file with _**/?**_
 
 ![dup](https://user-images.githubusercontent.com/99353146/161288938-c4018831-de9a-46c4-9200-4a9d3e17a1d0.jpg)
 
+***
+
+_**Author(s):**_
+
+_Mesut Kaptanoglu_
