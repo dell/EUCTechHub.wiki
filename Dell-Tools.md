@@ -45,15 +45,22 @@ Dell Command Update is a stand-alone application (Win32 or UWP) for client syste
 
 ## Dell Display Manager
 
+Dell Display Manager is a utility for Dell monitors that enhances everyday productivity through comprehensive management tools giving you optimal front of screen experience, efficient display management, and easy, effortless multitasking.
+
+https://dell.com/ddm
+https://www.delldisplaymanager.com/ 
+
 ***
 
 ## Dell Optimizer
+
+https://www.dell.com/optimizer
 
 ***
 
 ## Dell Trusted Device Agent
 
-
+https://www.dell.com/support/kbdoc/en-us/000126098/what-is-dell-trusted-device 
 
 ***
 
