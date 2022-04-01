@@ -17,4 +17,9 @@ Dell SupportAssist WMI with Fan detached:
 
 ![MicrosoftTeams-image (2)](https://user-images.githubusercontent.com/99353146/161244732-2983b888-640a-442b-9cf5-d049c02069b2.png)
 
+***
 
+_**Author(s):**_
+
+_Mesut Kaptanoglu_
+_Sven Riebe_
