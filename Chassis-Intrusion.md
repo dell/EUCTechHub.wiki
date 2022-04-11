@@ -31,6 +31,7 @@ _**Note: This example is leveraging direct WMI capabilities**_
 
 ## Example 3 - Reset a device with Chassis Intrusion (from "Tripped" to "Door closed")
 _**Note: This example is leveraging Dell Command Monitor**_
+
 As you can see from picture below, the device door was opened and closed. Thus status of Chassis Intrusion (CurrentValue) is 1 (Tripped). With the next line of code, leveraging value "4" (Trip reset) it will be reset to value "3" (Door closed). Now the system is able to detect the next chassis intrusion. 
 
 ![image](https://user-images.githubusercontent.com/99353146/156352764-b1b681ea-eba9-49ec-b71a-4b00dde3ba75.png)
