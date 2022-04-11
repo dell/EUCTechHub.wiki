@@ -81,5 +81,12 @@ You can also query the PPKG via PowerShell. In my following example it is easy, 
 
 ![image](https://user-images.githubusercontent.com/99353146/162709281-aa391e4f-930f-4bc3-a672-9a82c5ff54ab.png)
 
+***
+
+_**Author(s):**_
+
+_Mesut Kaptanoglu_
+
+
 
 # Thermal
