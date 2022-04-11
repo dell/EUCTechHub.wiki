@@ -86,11 +86,11 @@ You can also query the PPKG via PowerShell. In my following example it is easy, 
 
 ***
 
-_**Author(s) - "Intel Processor Power Management Utility" : **_
+**_**Author(s) - "Intel Processor Power Management Utility" :**_**
 
 _Mesut Kaptanoglu_
 
-_**Author(s) - "Thermal" : **_
+**_**Author(s) - "Thermal" : **_**
 
-_Mesut Kaptanoglu_
+xyz
 
