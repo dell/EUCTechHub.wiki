@@ -64,5 +64,5 @@ Documentation for translating Entitlement results:
 
 _**Author(s):**_
 
-_Mesut Kaptanoglu_
+_Mesut Kaptanoğlu_
 
