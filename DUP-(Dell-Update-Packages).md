@@ -32,4 +32,4 @@ Latest Command Line Options can be found by executing the DUP file with _**/?**_
 
 _**Author(s):**_
 
-_Mesut Kaptanoglu_
+_Mesut Kaptanoğlu_
