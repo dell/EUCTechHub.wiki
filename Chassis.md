@@ -21,4 +21,4 @@ Latitude Notebooks are generally available in different forms as well:
 
 _**Author(s):**_
 
-_Mesut Kaptanoglu_
+_Mesut Kaptanoğlu_
