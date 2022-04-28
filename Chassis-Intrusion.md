@@ -53,5 +53,5 @@ As you can see from picture below, the device door was opened and closed. Thus s
 
 _**Author(s):**_
 
-_Mesut Kaptanoglu_
+_Mesut Kaptanoğlu_
 
