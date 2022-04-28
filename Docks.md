@@ -34,4 +34,4 @@ _**Note: This example requires Dell Command Monitor**_
 
 _**Author(s):**_
 
-_Mesut Kaptanoglu_
+_Mesut Kaptanoğlu_
