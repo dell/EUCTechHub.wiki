@@ -12,7 +12,7 @@ The benefits of using Dell Custom Update catalog are:
   * Leverage several filtering options like criticality, update type or category for fast selection of updates
 * Automatic catalog creation further streamlines the process
   * ProSupportPlus or Flex entitled PC fleet will create a catalog without any manual steps
-* Cloud solution, no need to maintain an additional tool or infrastructure
+* Cloud solution, no need to maintain an additional tool or infrastructure (except "local" repository)
 * Works with your existing Management console, Infrastructure etc. 
 * Enables you to create local repositories in case of any network limitations in remote sites
 
