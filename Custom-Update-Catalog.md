@@ -16,6 +16,9 @@ The benefits of using Dell Custom Update catalog are:
 * Works with your existing Management console, Infrastructure etc. 
 * Enables you to create local repositories in case of any network limitations in remote sites
 
+## First steps
+![image](https://user-images.githubusercontent.com/99353146/181735160-02e17b5d-b041-4461-a92f-747d976c672f.png)
+
 ## Use with Dell Command Update
 Within Dell Command Update you can configure Update Source Location that allows the user to specify where to access the update information. By default, Default Source Location is selected which downloads and installs the updates from [downloads.dell.com]
 
