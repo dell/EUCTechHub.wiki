@@ -35,7 +35,3 @@ Sample result:
 You are can see now the CurrentValue shows differently.
 ![image](https://user-images.githubusercontent.com/99394991/186844100-7749bbf8-3111-4f6b-b45c-201a8e654bfb.png)
 
-
-Please beware if you are using a BIOS Password you need to add // -Arguments @{DefaultType=2;AuthorizationToken="Your BIOS PW"} //
-
-
